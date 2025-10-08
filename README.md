@@ -12,28 +12,6 @@ This project is a fully object-oriented chess game implemented in Python with a 
 - Easy setup using standard Python packages
 
 
-## Project Structure
-chess_game/
-│
-├── src/ # Core source code modules
-│ ├── pieces.py # Chess piece classes (Pawn, Rook, Knight, Bishop, Queen, King)
-│ ├── board.py # Board and piece position management
-│ ├── player.py # Player management
-│ ├── move.py # Move representation
-│ ├── game.py # Main game logic, rules, turn management
-│ ├── gui.py # Pygame GUI implementation
-│
-├── assets/ # Chess piece images with descriptive names
-│
-├── tests/ # Unit tests for game validation
-│ ├── test_game.py
-│
-├── resize_image.py # For resizing images
-├── run.py # Entry point to start the game
-├── README.md # This file gives detail explanation for the user
-├── requirements.txt # Required Python packages
-└── .gitignore # Recommended ignores
-
 ## Installation
 
 1. Clone the repository:
