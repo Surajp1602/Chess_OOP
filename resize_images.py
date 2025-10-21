@@ -17,3 +17,4 @@ for filename in os.listdir(input_folder):
             output_path = os.path.join(output_folder, filename)
             resized_img.save(output_path)
             print(f"Saved resized image: {output_path}")
+            
